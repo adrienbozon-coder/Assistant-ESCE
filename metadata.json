@@ -1,0 +1,6 @@
+{
+  "name": "Mehel — Assistant d'Adrien Bozon",
+  "description": "Assistant vocal personnel multilingue d'Adrien Bozon (français, anglais, espagnol, portugais, coréen) propulsé par Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
